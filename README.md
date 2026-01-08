@@ -1,4 +1,4 @@
-# Hi there, I'm [Your Name]! 👋
+# Hi there, I'm Rohit Choudhary! 👋
 
 I am a passionate **Master of Computer Applications (MCA)** student specializing in **Artificial Intelligence and Machine Learning** at Chandigarh University (Expected 2026). With a solid foundation in Computer Science and Cyber Security, I focus on building intelligent systems and data-driven solutions.
 
@@ -17,5 +17,5 @@ I am a passionate **Master of Computer Applications (MCA)** student specializing
 * **CyberCell Internship:** Investigated complex financial fraud cases and drafted legal documentation, blending technical skills with cyber-legal expertise.
 
 ---
-📫 **How to reach me:** [Dm me www.linkedin.com/in/rohit-choudhary31]
+📫 **How to reach me:** Dm me on linkedln www.linkedin.com/in/rohit-choudhary31
 ⚡ **Fun Fact:** I love exploring "winning products" for e-commerce and experimenting with automated content creation.
