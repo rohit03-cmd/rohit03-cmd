@@ -3,9 +3,9 @@
 I am a passionate **Master of Computer Applications (MCA)** student specializing in **Artificial Intelligence and Machine Learning** at Chandigarh University (Expected 2026). With a solid foundation in Computer Science and Cyber Security, I focus on building intelligent systems and data-driven solutions.
 
 ### 🛠️ Core Skills
-* **Languages:** Python, Java, SQL, Kotlin, PHP, JavaScript
+* **Languages:** Python, SQL, JavaScript, Mlops
 * **AI/ML:** PyTorch, Scikit-Learn, Pandas, NumPy, Deep Learning (YOLOv4)
-* **Tools & Platforms:** Git, Docker, Google Cloud Platform (GCP), Arduino, NodeMCU
+* **Tools & Platforms:** Git, Docker, Google Cloud Platform (GCP),
 * **Other Interests:** Cyber Security, IoT, and E-commerce Automation.
 
 ### 📁 Featured Projects
